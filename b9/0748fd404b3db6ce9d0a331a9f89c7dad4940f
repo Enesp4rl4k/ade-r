@@ -1,0 +1,44 @@
+README.md
+  s_f03727cc1b24ad::t_ba3cc70de1b8d5 3-54
+  s_f03727cc1b24ad::t_5f797ebf99aad0 1-2
+ader/blackbox.py
+  s_f03727cc1b24ad::t_3f6ff49482dbb7 1-101
+ader/camouflage.py
+  s_f03727cc1b24ad::t_cafdeef82c9ade 1-133
+ader/coords.py
+  s_f03727cc1b24ad::t_38bf8290701821 1-48
+ader/detection.py
+  s_f03727cc1b24ad::t_81e8980593e80c 1-94
+ader/engagement.py
+  s_f03727cc1b24ad::t_173d30e2ca20d7 1-382
+ader/geometry.py
+  s_f03727cc1b24ad::t_5d71bce4908576 1-70
+ader/iff.py
+  s_f03727cc1b24ad::t_2a96b6a9c67d07 1-283
+ader/occupancy.py
+  s_f03727cc1b24ad::t_ca63cc84c12f6a 1-106
+ader/security.py
+  s_f03727cc1b24ad::t_f0142f184575e6 1-114
+ader/wifi_sensing.py
+  s_f03727cc1b24ad::t_ec4ec3c7f2f7e6 1-35
+ader/zones.py
+  s_f03727cc1b24ad::t_d8b8eedc5af752 1-41
+missions/bina_demo.json
+  s_f03727cc1b24ad::t_f0ce8b1617d840 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "b90748fd404b3db6ce9d0a331a9f89c7dad4940f",
+  "prompts": {},
+  "sessions": {
+    "s_f03727cc1b24ad": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c911e1a7-0e9a-4916-a041-86a0adb60ce0",
+        "model": "default"
+      },
+      "human_author": "Enes Parlak <eparlak996@gmail.com>"
+    }
+  }
+}
