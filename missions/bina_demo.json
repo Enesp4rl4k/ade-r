@@ -1,0 +1,32 @@
+{
+  "id": "bina-demo",
+  "zones": ["koridor", "oda_A", "oda_B"],
+  "map_size": 900,
+  "seed": 0,
+  "fov": 220,
+  "explore_coverage_pct": 32,
+  "explore_steps": 40,
+  "on_link_loss": "CONTINUE_THEN_RTL",
+  "engagement": {
+    "attack_personnel_min": 1,
+    "attack_rf_motion_min_devices": 2,
+    "defend_on_blind_rf": true,
+    "secure_corridor": true,
+    "explore_coverage_for_rf_discovery": 0.25,
+    "two_phase_blind_room": true,
+    "blind_room_phase2_hold_s": 30
+  },
+  "iff": {
+    "friendly_zones": ["koridor"],
+    "use_camouflage_iff": true,
+    "friendly_camouflages": ["TURKISH_WOODLAND", "TURKISH_DESERT"],
+    "require_positive_hostile": true,
+    "protect_noncombatants": true,
+    "block_attack_if_friend_in_zone": true,
+    "require_hostile_for_attack": true,
+    "unknown_as_hostile": false
+  },
+  "security": {
+    "blind_rf_zones": ["oda_B"]
+  }
+}
